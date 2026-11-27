@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cenaduría Selecta | Restaurante de Comida Mexicana en Mexicali</title>
+  <meta name="description" content="Comida mexicana tradicional en Mexicali: caldo de res, chilaquiles, enchiladas, pozole, huevos divorciados y bufé de fin de semana. C. G 1510, Segunda." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>📍 C. G 1510, Segunda, 21100 Mexicali, B.C.</span>
+      <span>🕒 Abierto · Cierra a las 10:00 p.m. · 📞 686 552 4047 · 💲 $200–300 p/persona</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-badge">CS</span>
+        <span>Cenaduría Selecta</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú y Bufé</a></li>
+        <li><a href="contacto.html">Ubicación</a></li>
+        <li><a class="btn" href="#reservar">Reservar / Pedir</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="pill">★ 4.5 (4,620 opiniones) · Tradición mexicana en Mexicali</span>
+        <h1>Sabor tradicional mexicano y ambiente familiar en Mexicali</h1>
+        <p>
+          Disfruta caldos caseros, chilaquiles, enchiladas, pozole, huevos divorciados y nuestro popular bufé de fin de semana, acompañados de tortillas de harina o maíz recién hechas.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="menu.html">Ver menú destacado</a>
+          <a class="btn btn-outline" href="https://wa.me/526865524047?text=Hola%2C%20quisiera%20informaci%C3%B3n%20de%20Cenadur%C3%ADa%20Selecta." target="_blank" rel="noopener">WhatsApp: 686 552 4047</a>
+        </div>
+        <div class="badges">
+          <span class="badge">✓ Consumo en el lugar</span>
+          <span class="badge">✓ Pedidos desde el automóvil</span>
+          <span class="badge">✓ Entrega sin contacto</span>
+        </div>
+      </div>
+
+      <div class="card" id="reservar">
+        <h3 style="margin-bottom: 4px;">Mesa o pedido rápido</h3>
+        <p style="margin-bottom: 14px;">Envía tu solicitud por WhatsApp al instante.</p>
+        <form id="reserva-form">
+          <div class="form-group">
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" required placeholder="Ej. Carlos Mendoza" />
+          </div>
+          <div class="form-group">
+            <label for="personas">Personas</label>
+            <select id="personas">
+              <option>1 – 2 personas</option>
+              <option>3 – 4 personas</option>
+              <option>5 – 8 personas</option>
+              <option>Grupo grande</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="modalidad">Modalidad</label>
+            <select id="modalidad">
+              <option>Consumo en el lugar / Mesa</option>
+              <option>Pedido desde el automóvil</option>
+              <option>Entrega sin contacto</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="platillo">Platillo o comentario (opcional)</label>
+            <input type="text" id="platillo" placeholder="Ej. Caldo de res, chilaquiles, tortillas de harina" />
+          </div>
+          <button class="btn" type="submit" style="width: 100%;">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Platillos favoritos de la casa</h2>
+        <p>Porciones generosas y sazón casero con arroz rojo, café y tortillas de harina o maíz.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">Popular</span>
+          <h3>Caldo de Res</h3>
+          <p>Caldo limpio y bien desgrasado con verdura en su punto, arroz rojo, café y tortillas de harina o maíz a elegir.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Popular</span>
+          <h3>Huevos Divorciados</h3>
+          <p>Clásico desayuno y comida mexicana con salsas de gran sabor y guarniciones tradicionales.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Fin de semana</span>
+          <h3>Bufé de Fin de Semana</h3>
+          <p>Amplia variedad de guisos tradicionales mexicanos para disfrutar en familia con porciones generosas.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Tradicional</span>
+          <h3>Chilaquiles y Enchiladas</h3>
+          <p>Preparados al momento con salsas caseras, queso, crema y acompañamientos al gusto.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Tradicional</span>
+          <h3>Pozole, Sopa de Tortilla y Caldo de Pollo</h3>
+          <p>Opciones reconfortantes ideales para cualquier hora del día hasta las 10:00 p.m.</p>
+        </div>
+        <div class="card">
+          <span class="tag">A la parrilla</span>
+          <h3>Carne Asada, Fajitas de Res y Mole Poblano</h3>
+          <p>Platillos abundantes y bien servidos para quienes buscan comida completa y llena de sabor.</p>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 32px;">
+        <a class="btn btn-outline" href="menu.html">Ver menú completo →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Opiniones de comensales</h2>
+        <p>Más de 4,620 reseñas en Google respaldan el servicio y la sazón de Cenaduría Selecta.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div style="color: #d97706; font-weight: 700; margin-bottom: 8px;">★★★★★</div>
+          <p style="color: var(--text);">“Un lugar que desde que llegas te hace sentir como en casa. Su frase ‘Bienvenidos a su casa’ realmente describe la experiencia: el ambiente es muy bonito, cálido y acogedor.”</p>
+          <p style="margin-top: 10px; font-size: 0.88rem;"><strong>— Maggie’s A.</strong> · Local Guide</p>
+        </div>
+        <div class="card">
+          <div style="color: #d97706; font-weight: 700; margin-bottom: 8px;">★★★★★</div>
+          <p style="color: var(--text);">“Excelente servicio, comida muy buena y un ambiente familiar que te hará volver. Las fajitas de res están deliciosas y el platillo es grande para que no te quedes con hambre.”</p>
+          <p style="margin-top: 10px; font-size: 0.88rem;"><strong>— Daniel Salazar</strong> · Local Guide</p>
+        </div>
+        <div class="card">
+          <div style="color: #d97706; font-weight: 700; margin-bottom: 8px;">★★★★★</div>
+          <p style="color: var(--text);">“Caldo de res estaba muy bueno... limpio, no tiene grasa, la verdura está en su punto, arroz rojo, tortillas de harina o maíz, café muy bueno y atención muy amable.”</p>
+          <p style="margin-top: 10px; font-size: 0.88rem;"><strong>— Comensal en Google Maps</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Cenaduría Selecta</h4>
+        <p style="font-size: 0.92rem;">Restaurante de comida mexicana tradicional en Mexicali, B.C. Rango de precio aproximado: $200–300 por persona.</p>
+      </div>
+      <div>
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú y Bufé</a></li>
+          <li><a href="contacto.html">Ubicación y Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>📞 <a href="tel:+526865524047">686 552 4047</a></li>
+          <li>💬 <a href="https://wa.me/526865524047" target="_blank" rel="noopener">WhatsApp Directo</a></li>
+          <li>🌐 <a href="https://cenaduriaselecta.com" target="_blank" rel="noopener">cenaduriaselecta.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ubicación</h4>
+        <p style="font-size: 0.9rem;">C. G 1510, Segunda, 21100 Mexicali, B.C. · Abierto hasta las 10:00 p.m.</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Cenaduría Selecta · Mexicali, Baja California.</div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/526865524047?text=Hola%2C%20quisiera%20hacer%20un%20pedido%20o%20reservar%20en%20Cenadur%C3%ADa%20Selecta." target="_blank" rel="noopener">💬 Pedir / Reservar</a>
+  <script src="app.js"></script>
+</body>
+</html>
